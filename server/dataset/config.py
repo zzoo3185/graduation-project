@@ -1,0 +1,1 @@
+dataset_info = [{'original': 'question', 'field': 'question', 'display_name': '问题', 'data_type': 'string'}, {'original': 'answer', 'field': 'answer', 'display_name': '回答', 'data_type': 'string'}, {'original': 'label', 'field': 'label', 'display_name': '标签', 'data_type': 'integer'}, {'original': 'source', 'field': 'source', 'display_name': '来源', 'data_type': 'string'}]
